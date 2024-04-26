@@ -5,7 +5,7 @@ Welcome to the knou-ds wiki!
 
 ## 통계·데이터과학과 강의
 ### 1학년
-- [R컴퓨팅]()
+- [R컴퓨팅](https://github.com/Esantomi/knou-ds/wiki/R컴퓨팅)
 
 ### 2학년
-- [통계학개론]()
+- [통계학개론](https://github.com/Esantomi/knou-ds/wiki/통계학개론)
